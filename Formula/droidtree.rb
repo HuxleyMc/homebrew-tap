@@ -2,19 +2,19 @@
 class Droidtree < Formula
   desc "Android emulators per git worktree, for coding agents"
   homepage "https://github.com/HuxleyMc/droidtree"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/HuxleyMc/droidtree/releases/download/v0.2.0/droidtree-0.2.0-aarch64-apple-darwin.tar.gz"
-    sha256 "eda8a4f6b724c8b19d45ef0b2f32ee624004dadc0a9e6eeb3537269a6c2871e1"
+    url "https://github.com/HuxleyMc/droidtree/releases/download/v0.2.1/droidtree-0.2.1-aarch64-apple-darwin.tar.gz"
+    sha256 "b226aeb310cde501aa05e7b8637078351c67409c55fb7f0ac0932ef13e3a3d76"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/HuxleyMc/droidtree/releases/download/v0.2.0/droidtree-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "d33a5a9bf89c81cbd2a4c58f091110bae21065db83740e09b2d99d6a42ef3390"
+    url "https://github.com/HuxleyMc/droidtree/releases/download/v0.2.1/droidtree-0.2.1-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "039c24abc7aeac71a1546504a03ed8b959d91e1669aee50d0228d0534db6c617"
   end
 
   def install
